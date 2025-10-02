@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f3ec6467-af99-4296-a040-b8b2da0afdfb" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="33PcO52iJR76LIEVHqcMDzs2fhy" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;TestNG.CartPageTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.CartPageTest.testAddProductToCart.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.CheckoutPageTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.CheckoutPageTest.testCheckoutProcess.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.CompareTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.CompareTest.testAddProductsToCompare.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.CompareTest.testCompareProducts.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.HomePageTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.HomePageTest.testNegativeSearch.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.HomePageTest.testPositiveSearch.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.ProductPageTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.ProductPageTest.testAddProductToCart.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.RegisterPreconditionTest.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.RegisterPreconditionTest.testUserRegistration.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.WishlistTest.executor&quot;: &quot;Run&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/Logy Mohamed/IdeaProjects/NopCommerce/src/main/java/org/example/Main.java&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.ide.settings.web.browsers&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Logy Mohamed\IdeaProjects\NopCommerce\src\test\java\resources" />
+    </key>
+  </component>
+  <component name="RunManager" selected="TestNG.CompareTest">
+    <configuration name="CheckoutPageTest" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="NopCommerce" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="preconditions.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="preconditions" />
+      <option name="MAIN_CLASS_NAME" value="preconditions.CheckoutPageTest" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CompareTest" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="NopCommerce" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="preconditions.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="preconditions" />
+      <option name="MAIN_CLASS_NAME" value="preconditions.CompareTest" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CompareTest.testAddProductsToCompare" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="NopCommerce" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="preconditions.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="preconditions" />
+      <option name="MAIN_CLASS_NAME" value="preconditions.CompareTest" />
+      <option name="METHOD_NAME" value="testAddProductsToCompare" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CompareTest.testCompareProducts" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="NopCommerce" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="preconditions.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="preconditions" />
+      <option name="MAIN_CLASS_NAME" value="preconditions.CompareTest" />
+      <option name="METHOD_NAME" value="testCompareProducts" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="WishlistTest" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="NopCommerce" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="preconditions.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="preconditions" />
+      <option name="MAIN_CLASS_NAME" value="preconditions.WishlistTest" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="TestNG.CompareTest" />
+        <item itemvalue="TestNG.CompareTest.testAddProductsToCompare" />
+        <item itemvalue="TestNG.CompareTest.testCompareProducts" />
+        <item itemvalue="TestNG.WishlistTest" />
+        <item itemvalue="TestNG.CheckoutPageTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.25557.131" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f3ec6467-af99-4296-a040-b8b2da0afdfb" name="Changes" comment="" />
+      <created>1759222115774</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1759222115774</updated>
+      <workItem from="1759222116813" duration="11982000" />
+      <workItem from="1759237017262" duration="1106000" />
+      <workItem from="1759238419713" duration="7105000" />
+      <workItem from="1759248001415" duration="4589000" />
+      <workItem from="1759253569695" duration="1086000" />
+      <workItem from="1759254699569" duration="473000" />
+      <workItem from="1759299183985" duration="10514000" />
+      <workItem from="1759311312340" duration="1455000" />
+      <workItem from="1759317720335" duration="1846000" />
+      <workItem from="1759334308280" duration="5180000" />
+      <workItem from="1759397210492" duration="6000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/preconditions/HomePageTest.java</url>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

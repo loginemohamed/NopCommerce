@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="NopCommerce Suite">
+    <test name="All Tests">
+        <classes>
+
+            <class name="preconditions.RegisterPreconditionTest"/>
+            <class name="preconditions.HomePageTest"/>
+            <class name="preconditions.ProductPageTest"/>
+            <class name="preconditions.CartPageTest"/>
+            <class name="preconditions.CheckoutPageTest"/>
+            <class name="preconditions.WishlistTest"/>
+            <class name="preconditions.CompareTest"/>
+        </classes>
+    </test>
+</suite>

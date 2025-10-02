@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [NopCommerce Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="All Tests(failed)" verbose="0">
+    <classes>
+      <class name="preconditions.CartPageTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="testAddProductToCart"/>
+        </methods>
+      </class> <!-- preconditions.CartPageTest -->
+      <class name="preconditions.HomePageTest">
+        <methods>
+          <include name="testPositiveSearch" invocation-numbers="0 1 2 3 4 5 6 7 8 9"/>
+          <include name="teardown"/>
+          <include name="setup"/>
+          <include name="testNegativeSearch" invocation-numbers="0 1 2 3 4 5 6 7 8"/>
+        </methods>
+      </class> <!-- preconditions.HomePageTest -->
+      <class name="preconditions.CheckoutPageTest">
+        <methods>
+          <include name="registerNewUser"/>
+          <include name="testCheckoutProcess" invocation-numbers="1 3 4 5 6 7 8"/>
+        </methods>
+      </class> <!-- preconditions.CheckoutPageTest -->
+      <class name="preconditions.ProductPageTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="testAddProductToCart" invocation-numbers="0 3"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- preconditions.ProductPageTest -->
+      <class name="preconditions.WishlistTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="testAddProductToWishlist" invocation-numbers="0 1 2 3 4 5 7 8"/>
+        </methods>
+      </class> <!-- preconditions.WishlistTest -->
+    </classes>
+  </test> <!-- All Tests(failed) -->
+</suite> <!-- Failed suite [NopCommerce Suite] -->

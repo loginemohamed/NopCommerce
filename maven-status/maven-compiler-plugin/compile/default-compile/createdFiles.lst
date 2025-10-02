@@ -1,0 +1,13 @@
+pages\ProductPage.class
+utils\ConfigUtil.class
+pages\CartPage.class
+pages\HomePage.class
+pages\NewsletterPage.class
+Core\WebDriverFactory.class
+pages\ComparePage.class
+utils\CSVUtil.class
+utils\JSONUtil.class
+pages\CheckoutPage.class
+utils\ExcelUtil.class
+Core\BaseTest.class
+pages\WishlistPage.class

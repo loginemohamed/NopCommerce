@@ -1,0 +1,8 @@
+preconditions\CompareTest.class
+preconditions\RegisterPreconditionTest.class
+DriverManger\GetChromeDriver.class
+preconditions\WishlistTest.class
+preconditions\HomePageTest.class
+preconditions\ProductPageTest.class
+preconditions\CheckoutPageTest.class
+preconditions\CartPageTest.class
